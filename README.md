@@ -62,6 +62,7 @@ Maintained by [@andreasasprou](https://github.com/andreasasprou). For daily cove
 | [ElevenLabs](https://elevenlabs.io) | Voice cloning, text-to-speech, and Flows audio agents | [Profile](https://www.ai-primer.com/creative/tools/elevenlabs) |
 | [Lyria 3 Pro](https://deepmind.google/technologies/lyria/) | Google DeepMind's music generation via Gemini | -- |
 | [KittenTTS](https://github.com/kittentts/kittentts) | 25MB open-source TTS that runs on CPU | -- |
+| [Flow Music AI](https://flowmusicai.pro/) | Generates vocal songs and instrumentals from text prompts or original lyrics, with track previews and MP3 download. | -- |
 
 ## Writing
 
