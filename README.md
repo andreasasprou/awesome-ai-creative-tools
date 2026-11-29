@@ -33,6 +33,7 @@ Maintained by [@andreasasprou](https://github.com/andreasasprou). For daily cove
 | [Imagen](https://deepmind.google/technologies/imagen/) | Google DeepMind's image generation model | [Profile](https://www.ai-primer.com/creative/tools/imagen) |
 | [Recraft](https://www.recraft.ai) | Vector and raster image generation for designers | -- |
 | [Leonardo.ai](https://leonardo.ai) | Image generation with fine-tuning and model training | -- |
+| [Nor Canvas](https://norcanvas.com/) | Hosted infinite-canvas workbench for generating and combining images, text, and short videos | -- |
 
 ## Video Generation & Film
 
