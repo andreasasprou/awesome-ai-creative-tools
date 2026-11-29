@@ -33,6 +33,7 @@ Maintained by [@andreasasprou](https://github.com/andreasasprou). For daily cove
 | [Imagen](https://deepmind.google/technologies/imagen/) | Google DeepMind's image generation model | [Profile](https://www.ai-primer.com/creative/tools/imagen) |
 | [Recraft](https://www.recraft.ai) | Vector and raster image generation for designers | -- |
 | [Leonardo.ai](https://leonardo.ai) | Image generation with fine-tuning and model training | -- |
+| [AIBanner](https://www.aibanner.ai/) | Generates banner images from text prompts and optional reference images, with tools for social banner sizing and cropping. | -- |
 
 ## Video Generation & Film
 
