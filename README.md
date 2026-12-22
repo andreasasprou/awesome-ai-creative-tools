@@ -74,6 +74,7 @@ Maintained by [@andreasasprou](https://github.com/andreasasprou). For daily cove
 | [Gemini](https://gemini.google.com) | Google's AI assistant with research and charts | [Profile](https://www.ai-primer.com/creative/tools/gemini) |
 | [Grammarly](https://www.grammarly.com) | AI writing assistant with grammar and style checks | -- |
 | [Notion AI](https://www.notion.so/product/ai) | AI writing integrated into Notion workspace | -- |
+| [Quarry MCP](https://thestoryshack.com/writer/ai-assisted-writing/) | Check story continuity against character notes with an external AI assistant | -- |
 
 ## Product Design
 
